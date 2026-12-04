@@ -1,0 +1,9 @@
+Cubit
+Copyright (c) 2026 the Cubit authors
+
+This project is licensed under the MIT License (see LICENSE).
+
+third_party/go-mc26 and third_party/go-mc26-kit are derived from Tnze/go-mc
+(MIT, Copyright (c) 2019 Tnze); their own LICENSE files apply to them.
+
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
